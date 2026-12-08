@@ -1,0 +1,2 @@
+/api/arena/*  /.netlify/functions/arena-api/:splat  200!
+/*            /index.html                            200

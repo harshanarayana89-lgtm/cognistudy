@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "cogni — 1-on-1 NCERT Tutor",
+  "short_name": "cogni",
+  "description": "Classes 6–10 New NCERT gamified 1-on-1 AI study tutor, quizzes, flashcards & live duels.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

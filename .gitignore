@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-ssr/
+.vite/
+.netlify/
+*.local
+.env
+.env.local
+.env.*.local
+*.log
+*.tsbuildinfo
